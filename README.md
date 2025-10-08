@@ -6,7 +6,7 @@ npm install @expo/vector-icons
 
 import { Ionicons } from "@expo/vector-icons";
 
-<Ionicons name="home" size={40} color="blue" />
+"<Ionicons name="home" size={40} color="blue" />"
 
 tela de exemplo
  
